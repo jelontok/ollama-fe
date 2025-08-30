@@ -33,7 +33,15 @@ Before running this application, ensure you have:
 
 ### 1. Clone or Download
 ```bash
-cd C:\Work\J\ai-test\ollama-fe
+# Navigate to your desired directory
+cd /path/to/your/projects
+
+# If cloning from git:
+git clone <repository-url>
+cd ollama-fe
+
+# Or if you downloaded/created the files:
+cd ollama-fe
 ```
 
 ### 2. Install Dependencies
